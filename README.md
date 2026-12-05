@@ -1,1 +1,45 @@
 # Python-Paractice
+
+My daily Python practice repository. One new topic is added every day —
+small, clean and tested programs that build up from the basics to
+advanced Python, step by step.
+
+## How to run
+
+Run any day's program directly:
+
+```bash
+python day01_variables_and_data_types.py
+```
+
+Run all tests (Python's built-in `unittest`, no extra packages needed):
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+## Topics covered
+
+| Day | Topic | File |
+|-----|-------|------|
+| 1 | Variables and Data Types | `day01_variables_and_data_types.py` |
+
+See [PROGRESS.md](PROGRESS.md) for the day-by-day log.
+
+## Repository structure
+
+```text
+Python-Paractice/
+├── day01_variables_and_data_types.py   # Day 1 program
+├── tests/                              # unittest test for every day
+│   └── test_day01_variables_and_data_types.py
+├── PROGRESS.md                         # Daily progress log
+└── README.md
+```
+
+## Rules I follow here
+
+- One topic per day, in a logical learning order
+- Every program is tested before it is committed
+- Only Python's standard library — no unnecessary dependencies
+- No secrets or `.env` files are ever committed
