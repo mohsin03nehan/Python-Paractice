@@ -24,6 +24,7 @@ python -m unittest discover -s tests -v
 |-----|-------|------|
 | 1 | Variables and Data Types | `day01_variables_and_data_types.py` |
 | 2 | Operators | `day02_operators.py` |
+| 3 | Strings | `day03_strings.py` |
 
 See [PROGRESS.md](PROGRESS.md) for the day-by-day log.
 
@@ -33,9 +34,11 @@ See [PROGRESS.md](PROGRESS.md) for the day-by-day log.
 Python-Paractice/
 ├── day01_variables_and_data_types.py   # Day 1 program
 ├── day02_operators.py                  # Day 2 program
+├── day03_strings.py                    # Day 3 program
 ├── tests/                              # unittest test for every day
 │   ├── test_day01_variables_and_data_types.py
-│   └── test_day02_operators.py
+│   ├── test_day02_operators.py
+│   └── test_day03_strings.py
 ├── PROGRESS.md                         # Daily progress log
 └── README.md
 ```
