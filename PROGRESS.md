@@ -10,3 +10,4 @@ and an update to the README topics table.
 | 3 | 2026-12-07 | Strings (indexing/slicing, f-strings, reverse, vowels, palindrome, word count, title case, initials, join/split, email username) | ✅ Done — tests passing |
 | 4 | 2026-12-08 | Conditionals (`if/elif/else`, nested conditions, ternary expression, `match/case`; grades, leap year, age groups, ticket prices, password strength, discount tiers) | ✅ Done — tests passing |
 | 5 | 2026-12-09 | Loops (`for`/`while`, `range`, `break`/`continue`, `for...else`, nested loops, `enumerate`, `zip`; sum/factorial, Fibonacci, primes, FizzBuzz, star triangle) | ✅ Done — tests passing |
+| 6 | 2026-12-10 | Lists (indexing/slicing, `append`/`insert`/`remove`, searching `index`/`count`, sorting, copying vs sharing, removing duplicates, flattening, chunking, rotating, merging sorted lists) | ✅ Done — tests passing |
