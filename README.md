@@ -28,6 +28,7 @@ python -m unittest discover -s tests -v
 | 4 | Conditionals | `day04_conditionals.py` |
 | 5 | Loops | `day05_loops.py` |
 | 6 | Lists | `day06_lists.py` |
+| 7 | Tuples and Sets | `day07_tuples_and_sets.py` |
 
 See [PROGRESS.md](PROGRESS.md) for the day-by-day log.
 
@@ -41,13 +42,15 @@ Python-Paractice/
 ├── day04_conditionals.py               # Day 4 program
 ├── day05_loops.py                        # Day 5 program
 ├── day06_lists.py                        # Day 6 program
+├── day07_tuples_and_sets.py              # Day 7 program
 ├── tests/                              # unittest test for every day
 │   ├── test_day01_variables_and_data_types.py
 │   ├── test_day02_operators.py
 │   ├── test_day03_strings.py
 │   ├── test_day04_conditionals.py
 │   ├── test_day05_loops.py
-│   └── test_day06_lists.py
+│   ├── test_day06_lists.py
+│   └── test_day07_tuples_and_sets.py
 ├── PROGRESS.md                         # Daily progress log
 └── README.md
 ```
