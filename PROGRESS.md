@@ -12,3 +12,4 @@ and an update to the README topics table.
 | 5 | 2026-12-09 | Loops (`for`/`while`, `range`, `break`/`continue`, `for...else`, nested loops, `enumerate`, `zip`; sum/factorial, Fibonacci, primes, FizzBuzz, star triangle) | ✅ Done — tests passing |
 | 6 | 2026-12-10 | Lists (indexing/slicing, `append`/`insert`/`remove`, searching `index`/`count`, sorting, copying vs sharing, removing duplicates, flattening, chunking, rotating, merging sorted lists) | ✅ Done — tests passing |
 | 7 | 2026-12-11 | Tuples and Sets (packing/unpacking, immutability, named tuples; set uniqueness, union/intersection/difference/symmetric difference, subset checks, `add`/`discard`) | ✅ Done — tests passing |
+| 8 | 2026-12-12 | Dictionaries (key/value pairs, safe `get`, add/update/remove without mutating, merging with `\|`, word counting, grouping, inverting, top value, nested lookup) | ✅ Done — tests passing |
