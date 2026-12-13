@@ -13,3 +13,4 @@ and an update to the README topics table.
 | 6 | 2026-12-10 | Lists (indexing/slicing, `append`/`insert`/`remove`, searching `index`/`count`, sorting, copying vs sharing, removing duplicates, flattening, chunking, rotating, merging sorted lists) | ✅ Done — tests passing |
 | 7 | 2026-12-11 | Tuples and Sets (packing/unpacking, immutability, named tuples; set uniqueness, union/intersection/difference/symmetric difference, subset checks, `add`/`discard`) | ✅ Done — tests passing |
 | 8 | 2026-12-12 | Dictionaries (key/value pairs, safe `get`, add/update/remove without mutating, merging with `\|`, word counting, grouping, inverting, top value, nested lookup) | ✅ Done — tests passing |
+| 9 | 2026-12-13 | Functions (parameters, default values, keyword arguments, `*args`/`**kwargs`, multiple return values, docstrings/type hints, functions as values, closures, counter factory) | ✅ Done — tests passing |
