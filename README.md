@@ -34,6 +34,7 @@ python -m unittest discover -s tests -v
 | 10 | String Methods | `day10_string_methods.py` |
 | 11 | List Comprehensions | `day11_list_comprehensions.py` |
 | 12 | Error Handling (try/except) | `day12_error_handling.py` |
+| 13 | File Handling | `day13_file_handling.py` |
 
 See [PROGRESS.md](PROGRESS.md) for the day-by-day log.
 
@@ -53,6 +54,7 @@ Python-Paractice/
 ├── day10_string_methods.py               # Day 10 program
 ├── day11_list_comprehensions.py        # Day 11 program
 ├── day12_error_handling.py             # Day 12 program
+├── day13_file_handling.py              # Day 13 program
 ├── tests/                              # unittest test for every day
 │   ├── test_day01_variables_and_data_types.py
 │   ├── test_day02_operators.py
@@ -65,7 +67,8 @@ Python-Paractice/
 │   ├── test_day09_functions.py
 │   ├── test_day10_string_methods.py
 │   ├── test_day11_list_comprehensions.py
-│   └── test_day12_error_handling.py
+│   ├── test_day12_error_handling.py
+│   └── test_day13_file_handling.py
 ├── PROGRESS.md                         # Daily progress log
 └── README.md
 ```
