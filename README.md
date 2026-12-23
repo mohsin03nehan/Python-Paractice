@@ -40,6 +40,7 @@ python -m unittest discover -s tests -v
 | 16 | Inheritance | `day16_inheritance.py` |
 | 17 | Dunder Methods | `day17_dunder_methods.py` |
 | 18 | Generators | `day18_generators.py` |
+| 19 | Decorators | `day19_decorators.py` |
 
 See [PROGRESS.md](PROGRESS.md) for the day-by-day log.
 
@@ -65,6 +66,7 @@ Python-Paractice/
 ├── day16_inheritance.py                # Day 16 program
 ├── day17_dunder_methods.py             # Day 17 program
 ├── day18_generators.py                 # Day 18 program
+├── day19_decorators.py                 # Day 19 program
 ├── tests/                              # unittest test for every day
 │   ├── test_day01_variables_and_data_types.py
 │   ├── test_day02_operators.py
@@ -83,7 +85,8 @@ Python-Paractice/
 │   ├── test_day15_classes_and_objects.py
 │   ├── test_day16_inheritance.py
 │   ├── test_day17_dunder_methods.py
-│   └── test_day18_generators.py
+│   ├── test_day18_generators.py
+│   └── test_day19_decorators.py
 ├── PROGRESS.md                         # Daily progress log
 └── README.md
 ```
