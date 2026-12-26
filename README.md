@@ -43,6 +43,7 @@ python -m unittest discover -s tests -v
 | 19 | Decorators | `day19_decorators.py` |
 | 20 | Lambda and Built-in Functions | `day20_lambda_and_built_in_functions.py` |
 | 21 | Regular Expressions | `day21_regular_expressions.py` |
+| 22 | Dates and Time | `day22_dates_and_time.py` |
 
 See [PROGRESS.md](PROGRESS.md) for the day-by-day log.
 
@@ -71,6 +72,7 @@ Python-Paractice/
 ├── day19_decorators.py                 # Day 19 program
 ├── day20_lambda_and_built_in_functions.py  # Day 20 program
 ├── day21_regular_expressions.py        # Day 21 program
+├── day22_dates_and_time.py             # Day 22 program
 ├── tests/                              # unittest test for every day
 │   ├── test_day01_variables_and_data_types.py
 │   ├── test_day02_operators.py
@@ -92,7 +94,8 @@ Python-Paractice/
 │   ├── test_day18_generators.py
 │   ├── test_day19_decorators.py
 │   ├── test_day20_lambda_and_built_in_functions.py
-│   └── test_day21_regular_expressions.py
+│   ├── test_day21_regular_expressions.py
+│   └── test_day22_dates_and_time.py
 ├── PROGRESS.md                         # Daily progress log
 └── README.md
 ```
